@@ -251,3 +251,7 @@ Changes to the skill's behaviour belong in [`SKILL.md`](SKILL.md) or
 ## License
 
 [MIT](LICENSE)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
