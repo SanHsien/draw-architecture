@@ -51,7 +51,7 @@ pwsh -NoProfile -File tools\dev_check.ps1
 
 這是 fork 文件與 example scene 的硬閘門，不是瀏覽器裡的互動回歸。viewer 行為變更時，在瀏覽器打開 `examples/shoply-canvas.html`。
 
-上游沒有產品 unit CI；本 fork 的 `validate.yml` 在 Ubuntu 與 Windows 上跑同一條 Node 驗證。`publish.yml` 只在官方 `yulonghe97/draw-architecture` 發 npm。
+上游沒有產品 unit CI；本 fork 的 `validate.yml` 在 Windows 上跑同一條 Node 驗證。`publish.yml` 只在官方 `yulonghe97/draw-architecture` 發 npm。
 
 ## 不要做的事
 

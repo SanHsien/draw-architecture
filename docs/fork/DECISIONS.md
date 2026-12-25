@@ -149,3 +149,7 @@ pytest 9.1.0 的 `python -m pytest tests -q` 全部通過；最新版 pytest 9.2
 不把新版可用誤當成舊版不相容；strict 檢查保留最新版與 hold 原因供審查，不修改檢查器或 workflow。
 
 **觸發條件**：測試或設定開始使用 pytest 9.2+ 專屬功能，或 9.1 相容性驗證失敗時，重新評估下限與 hold。
+
+## 2026-12-26：測試只在 Windows 跑
+
+本 repo 只維護 Windows（維護者 2026-12-22 的決定）。`fork-maintenance.yml` 與 `validate.yml` 拿掉 Ubuntu；Windows 的 `tools/dev_check.ps1` 與 example scene 已涵蓋同樣的步驟。同步上游時不要帶回來。

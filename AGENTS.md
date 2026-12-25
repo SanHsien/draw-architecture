@@ -10,7 +10,7 @@
 `origin` 是 `SanHsien/draw-architecture`，`upstream` 是原作者 repo，預設分支皆為 `main`。
 保留上游作者、MIT 授權與產品 `SKILL.md`。本 fork 的維護差異記在 [`FORK.md`](FORK.md) 與 [`docs/fork/DECISIONS.md`](docs/fork/DECISIONS.md)。
 
-主要開發與完整 overlay 驗收環境是 **Windows 11 + PowerShell**；Ubuntu CI 補跨平台相容性。
+主要開發與完整 overlay 驗收環境是 **Windows 11 + PowerShell**；CI 的測試也只在 Windows 跑。
 產品 scene 驗證（`node scripts/validate.js`）在 Windows 本機 gate 與 `validate.yml` 都跑。
 
 ## 硬性邊界

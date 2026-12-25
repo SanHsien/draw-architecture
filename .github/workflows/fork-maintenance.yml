@@ -47,7 +47,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        os: [windows-latest]
     env:
       PYTHONUTF8: "1"
       PYTHONIOENCODING: utf-8
@@ -71,17 +71,5 @@ jobs:
         run: python -m pip install -r requirements-dev.txt
 
       - name: Canonical fork gate
-        if: runner.os == 'Windows'
         shell: pwsh
         run: pwsh -NoProfile -File tools/dev_check.ps1
-
-      - name: Canonical fork gate
-        if: runner.os != 'Windows'
-        run: |
-          node scripts/validate.js examples/shoply-scene.js
-          node bin/cli.js --version
-          node bin/cli.js --help
-          python -m compileall -q tools tests
-          python -m ruff check --select E9,F tools tests
-          python -m pytest tests -q
-          python tools/check_links.py
